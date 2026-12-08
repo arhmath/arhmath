@@ -15,12 +15,31 @@ Berikut adalah beberapa proyek penting saya:
 ### 1. Suka-Talk: Aplikasi Chat Mahasiswa UIN Suka
 * **Deskripsi:** Aplikasi *chat* desktop untuk mahasiswa UIN Sunan Kalijaga Yogyakarta, mendukung chat pribadi dan grup dengan verifikasi akun student.
 * **Teknologi:** Python, Django, PyQt/Tkinter (Desktop GUI), Pusher, Git.
-* **Status:** Dalam Pengembangan
+* **Status:** Selesai
 
 ### 2. Smart Water Filter: Sistem IoT Mendeteksi Kualitas Air Menggunakan Sensor TDS Meter & Suhu
-* **Deskripsi:** Sistem IoT yang menggunakan beberapa Sensor seperti TDS Meter, Suhu, Ultrasonik (HC-SR04) untuk mendeteksi kualitas air
-* **Teknologi:** Python, Github, Tkinter, Blynk.
+* **Deskripsi:** Sistem IoT yang menggunakan beberapa Sensor seperti TDS Meter, Suhu, Ultrasonik (HC-SR04) untuk mendeteksi kualitas air.
+* **Teknologi:** Python, GitHub, Tkinter, Blynk.
+* **Status:** Selesai
+
+### 3. Lokara
+* **Deskripsi:** Sistem pelaporan fasilitas publik untuk Kota Palu, Sulawesi Tengah, yang memudahkan masyarakat melaporkan berbagai kendala seperti jalan berlubang, lampu jalan mati, dan permasalahan fasilitas kota lainnya.*
+* **Teknologi:** React, GitHub, Supabase, Three.js, Python, Vercel.
 * **Status:** Dalam Pengembangan
+* **Link:** https://lokara.web.id
+
+### 4. MathQuest: Gamified Adaptive Learning
+* **Deskripsi:** Solusi teknologi di bawah tema *Accessible & Adaptive Learning* yang mengintegrasikan elemen gamifikasi untuk mengubah proses belajar matematika menjadi petualangan yang interaktif, inklusif, personal, dan menyenangkan, membantu siswa meningkatkan pemahaman melalui pengalaman belajar yang adaptif.
+* **Teknologi:** React, GitHub, Vite, Supabase, Railway, Vercel.
+* **Status:** Selesai
+* **Link:** https://mathquest-rose.vercel.app/
+
+### 5. Deen
+* **Deskripsi:** Platform web pembelajaran Islami yang dirancang dengan pendekatan belajar, berlatih, dan melihat perkembangan. Platform ini menggabungkan materi pembelajaran, kuis, gamifikasi, ruang belajar, pemantauan progres, serta asisten AI dalam satu pengalaman digital.
+* **Teknologi:** Next.JS, GitHub, Firebase, Vercel.
+* **Status:** Selesai
+* **Link:** https://web-deen.vercel.app/
+
 ---
 
 ### 🧰 Languages and Tools
@@ -69,30 +88,34 @@ Berikut adalah beberapa proyek penting saya:
 
 <h3 align="left">📲 My Sosial Media:</h3>
 <p align="left">
-<a href = "mailto:arhamathillah@gmail.com" target="blank"><img align="center" title="arhamathillah@gmail.com" src="https://img.icons8.com/fluent/48/000000/gmail.png" alt="arham-email" height="35" width="40"/></a>
-<a href="www.linkedin.com/in/arham-athillah-985776371" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ahmad-linkdin" height="30" width="40" /></a>
-<a href="https://www.instagram.com/arhmath/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ahmad-ig" height="30" width="40" /></a>
+<a href="mailto:arhamathillah@gmail.com" target="blank"><img align="center" title="arhamathillah@gmail.com" src="https://img.icons8.com/fluent/48/000000/gmail.png" alt="arham-email" height="35" width="40"/></a>
+<a href="https://www.linkedin.com/in/arham-athillah-985776371" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arham-linkedin" height="30" width="40" /></a>
+<a href="https://www.instagram.com/arhmath/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="arham-ig" height="30" width="40" /></a>
 </p>
 <br />
 
-<table align="center" style="width: 100%; border: none;">
-  <tr>
-    <td style="width: 50%; text-align: center; border: none;">
-      <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=arhmath&theme=dark&hide_border=true&no-bg=true&no-frame=true&langs_count=10" alt="Top Languages" />
-    </td>
-    <td style="width: 50%; text-align: center; border: none;">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=zaaammmmm&theme=dark&hide_border=true" alt="GitHub Streak" title="🔥 Get streak stats for your profile at git.io/streak-stats" />
-      <br/><br/> <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=arhmath&show_icons=true&include_all_commits=true&theme=dark&hide_border=true&no-bg=true&no-frame=true" alt="GitHub Stats" />
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-
-<p align="center">
-  <a href="https://github.com/zaaammmmm/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=arhmath&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true&no-bg=true&no-frame=true" alt="zaaammmmm's Activity Graph" />
+  <a href="https://gitshine.com/stats/arhmath">
+    <img src="https://gitshine.com/card/arhmath?layout=city&theme=night" width="100%" alt="GitHub 3D Contribution City" />
   </a>
-</p>
+
+  <sub>Every contribution represents another step in the journey of building something meaningful.</sub>
+
+</div>
+
+<br />
+
+📊 GitHub Statistics
+
+<div align="center">
+
+  <a href="https://gitshine.com/stats/arhmath">
+    <img src="https://gitshine.com/card/arhmath?theme=night" width="100%" alt="Arham's GitHub Statistics" />
+  </a>
+
+</div>
+
 ---
 
 **© 2025 Arham Athillah**
